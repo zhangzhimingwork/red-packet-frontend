@@ -196,13 +196,7 @@ const WalletConnect: React.FC<WalletConnectProps> = ({ className = '' }) => {
         >
           <div className="w-7 h-7 rounded-full overflow-hidden">
             {ensAvatar ? (
-              // 使用原生 img 避开 next/image 对外部域名的配置限制
-              // <Image src={ensAvatar} width={7} height={7} alt={ensName || 'avatar'} />
-              <img
-                src={ensAvatar}
-                alt={ensName || 'avatar'}
-                className="w-full h-full object-cover"
-              />
+              <Image src={ensAvatar} width={28} height={28} alt={ensName || 'avatar'} />
             ) : (
               <Blockies
                 key={address}
@@ -227,12 +221,7 @@ const WalletConnect: React.FC<WalletConnectProps> = ({ className = '' }) => {
               <div className="flex items-center space-x-4 mb-4">
                 <div className="w-16 h-16 rounded-full overflow-hidden ring-4 ring-white shadow-lg">
                   {ensAvatar ? (
-                    // <Image src={ensAvatar} width={16} height={16} alt={ensName || 'avatar'} />
-                    <img
-                      src={ensAvatar}
-                      alt={ensName || ''}
-                      className="w-full h-full object-cover"
-                    />
+                    <Image src={ensAvatar} width={64} height={64} alt={ensName || 'avatar'} />
                   ) : (
                     <Blockies
                       key={address}
